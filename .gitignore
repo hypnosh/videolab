@@ -1,0 +1,7 @@
+node_modules/
+.venv/
+.cache/
+models/
+public/_smoke-test/
+output/.frames/
+output/*.mp4

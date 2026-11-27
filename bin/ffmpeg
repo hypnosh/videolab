@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -euo pipefail
+ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+BIN_PATH="$(node -p "require('$ROOT_DIR/node_modules/ffmpeg-static')")"
+exec "$BIN_PATH" "$@"
