@@ -1,0 +1,15 @@
+{
+  "idle": { "fps": 2.5, "loop": true, "pingPong": false, "bobIfHeld": false },
+  "talk": { "fps": 6, "loop": true, "pingPong": false, "bobIfHeld": false },
+  "walk_left": { "fps": 7, "loop": true, "pingPong": false, "bobIfHeld": false },
+  "walk_right": { "fps": 7, "loop": true, "pingPong": false, "bobIfHeld": false },
+  "emphasize": { "fps": 3, "loop": false, "pingPong": false, "bobIfHeld": true },
+  "gesture_both": { "fps": 4, "loop": false, "pingPong": false, "bobIfHeld": true },
+  "gesture_right": { "fps": 4, "loop": false, "pingPong": false, "bobIfHeld": true },
+  "nod": { "fps": 4, "loop": true, "pingPong": true, "bobIfHeld": false },
+  "shake": { "fps": 4, "loop": true, "pingPong": true, "bobIfHeld": false },
+  "think": { "fps": 1.5, "loop": true, "pingPong": true, "bobIfHeld": false },
+  "bow": { "fps": 0, "loop": false, "pingPong": false, "bobIfHeld": false },
+  "enter": { "fps": 0, "loop": false, "pingPong": false, "bobIfHeld": false },
+  "exit": { "fps": 0, "loop": false, "pingPong": false, "bobIfHeld": false }
+}

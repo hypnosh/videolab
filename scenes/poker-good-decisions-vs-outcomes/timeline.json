@@ -1,0 +1,116 @@
+{
+  "slug": "poker-good-decisions-vs-outcomes",
+  "title": "Poker Taught Me to Stop Confusing Good Decisions With Good Outcomes",
+  "source": "https://www.amitsharma.tech/posts/2026-10-14-poker-taught-me-to-stop-confusing-good-decisions-with-good-outcomes/",
+  "channelName": "Product Problem Solver",
+  "audioDuration": 108.15,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "adLibNotes": [
+    "Scene 1: spoken 'for a long time' instead of scripted 'for a living' (8.62s-9.30s).",
+    "Scene 5: spoken 'say what you would change your mind' twice (90.98s-94.44s)."
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "name": "Hook",
+      "start": 0.0,
+      "end": 12.9,
+      "narration": "You can make the right decision and still lose. And you can make a terrible one and win. I learned this playing poker for a long time, and I still use it every day in product and startup work.",
+      "visual": "Title card in Garamond, then the founder walks in and shrugs. Line-art playing card (vector, not pixel) flips beside him.",
+      "onScreen": "Right decision. Wrong outcome.",
+      "keyWords": [
+        { "word": "right decision", "start": 2.66, "end": 3.26 },
+        { "word": "lose", "start": 3.84, "end": 4.5 },
+        { "word": "terrible one", "start": 5.6, "end": 6.1 },
+        { "word": "poker", "start": 8.36, "end": 8.62 },
+        { "word": "product and startup", "start": 10.6, "end": 11.34 }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Resulting",
+      "start": 12.9,
+      "end": 34.2,
+      "narration": "Poker players call it resulting: judging a decision by how it turned out. A feature ships, adoption explodes, and we praise the strategy. A launch flops, and we doubt everything. But outcomes are feedback, not a verdict. Ask what you knew at the time, and whether the call was reasonable given that.",
+      "visual": "2x2 matrix. Columns: Good outcome / Bad outcome. Rows: Good decision / Bad decision. Cells: Earned win, Bad luck, Dumb luck, Deserved loss. Founder points at the matrix. Orange highlight on Bad luck.",
+      "onScreen": "Resulting",
+      "keyWords": [
+        { "word": "resulting", "start": 14.02, "end": 14.42 },
+        { "word": "adoption explodes", "start": 19.16, "end": 19.6 },
+        { "word": "launch flops", "start": 21.88, "end": 22.4 },
+        { "word": "outcomes are feedback", "start": 24.66, "end": 25.36 },
+        { "word": "reasonable", "start": 28.54, "end": 29.06 }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Expected value",
+      "start": 34.2,
+      "end": 59.0,
+      "narration": "Second: expected value beats hope. At the table, you fold hands that can still win if the price is too high. In business we do the opposite. We chase the prospect because we have already spent time. We keep funding the roadmap item because we have sunk months into it. We have come this far, it has to work is hope dressed up as strategy. Sunk costs are gone. Ask what the resources you still have should do next.",
+      "visual": "Two horizontal bars, Cost to continue vs Expected return (no numbers, illustrative only). A gray Sunk costs block sits to the left with a strike-through. Founder thinks. Orange on the strike-through word Sunk.",
+      "onScreen": "Hope dressed up as strategy",
+      "keyWords": [
+        { "word": "expected value", "start": 35.04, "end": 35.78 },
+        { "word": "hope", "start": 36.02, "end": 36.72 },
+        { "word": "chase", "start": 43.0, "end": 43.12 },
+        { "word": "sunk", "start": 48.78, "end": 49.0 },
+        { "word": "hope dressed up as strategy", "start": 51.86, "end": 53.0 },
+        { "word": "Sunk costs", "start": 53.58, "end": 54.3 },
+        { "word": "next", "start": 57.04, "end": 58.06 }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Runway",
+      "start": 59.0,
+      "end": 77.8,
+      "narration": "Third: protect your bankroll. In poker, bad variance can knock you out before your edge shows up. In startups, runway is your bankroll. It decides how many experiments you can run. Take risks you can survive, and do not let one bad bet end your ability to place the next one.",
+      "visual": "A horizontal runway bar that shortens in steps. Small tick marks along it, each labelled experiment. Remaining part in orange. Founder stands at the end of the bar.",
+      "onScreen": "Runway = experiments you can run",
+      "keyWords": [
+        { "word": "bankroll", "start": 61.36, "end": 62.08 },
+        { "word": "bad variance", "start": 63.48, "end": 63.96 },
+        { "word": "runway", "start": 67.36, "end": 67.74 },
+        { "word": "experiments", "start": 70.02, "end": 70.32 },
+        { "word": "survive", "start": 72.5, "end": 72.88 },
+        { "word": "one bad bet", "start": 73.68, "end": 74.88 }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Uncertainty",
+      "start": 77.8,
+      "end": 97.0,
+      "narration": "Fourth: decide before you have all the information. In poker you work with ranges and update as the hand goes on. Waiting for certainty is not rigour, it is paralysis in a diligence costume. Make your best call, say what would change your mind, and design the next step to learn more.",
+      "visual": "A wide cone of possibilities narrowing left to right across three labelled steps: Signal, Small test, Update. Founder thinks. Orange on the label What would change my mind?.",
+      "onScreen": "Make uncertainty manageable",
+      "keyWords": [
+        { "word": "all the information", "start": 80.28, "end": 80.9 },
+        { "word": "ranges", "start": 82.68, "end": 82.9 },
+        { "word": "update", "start": 83.16, "end": 83.4 },
+        { "word": "certainty", "start": 85.72, "end": 86.08 },
+        { "word": "change your mind", "start": 91.52, "end": 94.44 },
+        { "word": "next step", "start": 95.36, "end": 95.62 }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Takeaway",
+      "start": 97.0,
+      "end": 108.15,
+      "narration": "You do not choose the river card. You choose whether you are making a good bet. So make better bets, survive the variance, and learn fast enough to improve the next one.",
+      "visual": "Large closing line in Garamond with better bets in orange. Founder celebrates. Then channel name Product Problem Solver.",
+      "onScreen": "Make better bets.",
+      "keyWords": [
+        { "word": "river card", "start": 98.44, "end": 98.9 },
+        { "word": "good bet", "start": 100.54, "end": 101.22 },
+        { "word": "better bets", "start": 102.1, "end": 102.66 },
+        { "word": "survive the variance", "start": 102.8, "end": 103.44 },
+        { "word": "next one", "start": 104.92, "end": 105.34 }
+      ]
+    }
+  ]
+}
